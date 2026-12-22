@@ -1,37 +1,43 @@
 <h1 align="center">Hi 👋, I'm Ahmed Naser</h1>
-<h3 align="center">I turn complex ideas into scalable Flutter apps 📱</h3>
+<h3 align="center">Flutter Developer in Cairo, open to remote roles and relocation</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Flutter+Developer;Building+Real+World+Apps;ERP+%7C+Delivery+%7C+AI+Systems;Clean+Architecture+Enthusiast&center=true&width=500&height=45">
+  <a href="https://ahmednaser7897.github.io/portfolio/">Portfolio</a> ·
+  <a href="https://drive.google.com/drive/folders/1ryP4gob6Kw9wwcFgLbwZPhsf475KEMJT">Flutter CV</a> ·
+  <a href="https://drive.google.com/drive/folders/1dlNQq2_nSfchfea2lIFuTO_Nryyb81vW">Backend CV</a> ·
+  <a href="https://www.linkedin.com/in/ahmednaser7897/">LinkedIn</a> ·
+  <a href="mailto:ahmednaserb9@gmail.com">Email</a>
 </p>
 
 ---
 
-## 🧠 About Me
-I don’t just build mobile apps — I build **complete systems**.
+## About me
 
-- 📱 Flutter Developer with real production experience  
-- 🚀 Built **15+ apps** used by thousands of users  
-- 🧩 Focused on **clean architecture & scalable systems**  
-- 🔌 Strong in APIs, Firebase, real-time features  
-- 🌍 Worked on products across multiple countries  
+- Building Flutter apps professionally since 2022, with 15+ apps contributed to across ERP, ride-hailing, delivery, e-commerce and healthcare
+- Worked on SALIS ERP, used by 25,000+ people in Saudi Arabia
+- Clients in Saudi Arabia, Iraq, Jordan, Libya, Morocco and Egypt
+- Growing on the backend with ASP.NET Core
 
 ---
 
-## ⚙️ Tech Stack
+## Tech stack
+
+**Mobile:** Flutter, Dart, Cubit/Bloc, GetX, Provider, Firebase, Google Maps, WebSockets, deep linking, Hive, SQLite
+
+**Backend:** C#, ASP.NET Core, Entity Framework Core, SQL Server, MediatR, JWT
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nodejs,git,github,postman" />
+  <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=flutter,dart,firebase,cs,dotnet,git,github,postman" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## Featured projects
 
 ### 🟣 SALIS ERP System (25K+ Users)
 - Large-scale ERP system used in Saudi Arabia  
 - Employee tracking (geofencing), attendance & reporting  
 - Missions tracking, bonds management, invoices & orders  
-- Built for real business operations at scale  
 
 🌐 [Website](https://saliserp.com/)
 
@@ -46,7 +52,16 @@ I don’t just build mobile apps — I build **complete systems**.
 - 🟢 [User App](https://play.google.com/store/apps/details?id=com.engaz.massarUser)  
 - 🟢 [Shop App](https://play.google.com/store/apps/details?id=engaz.technology.deals.shop)  
 - 🚗 [Captain App](https://play.google.com/store/apps/details?id=com.engaz.massarCaptainsApp)  
-- 🍎 [iOS App](https://apps.apple.com/us/app/deals-shop-%D8%AF%D9%8A%D9%84%D8%B2-%D8%B4%D9%88%D8%A8/id6751503786)
+- 🍎 [Shop iOS](https://apps.apple.com/us/app/deals-shop-%D8%AF%D9%8A%D9%84%D8%B2-%D8%B4%D9%88%D8%A8/id6751503786)
+
+---
+
+### 🟢 Academy – ASP.NET Core API
+- Education API for courses, students, instructors and enrollments
+- Clean Architecture, CQRS with MediatR, EF Core and SQL Server
+- JWT with refresh tokens, Arabic/English localization, Serilog logging
+
+💻 [Source code](https://github.com/ahmednaser7897/Academy)
 
 ---
 
@@ -108,43 +123,13 @@ I don’t just build mobile apps — I build **complete systems**.
 - Performance optimization & smooth UX  
 
 📱 Apps:
-- 🍎 [App 1](https://apps.apple.com/us/app/iraqi-plus/id6670759105)  
-- 🍎 [App 2](https://apps.apple.com/us/app/iraq-plus-co-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%84%D8%B3-%D8%B4%D8%B1%D9%83%D8%A9/id6746558156)
+- 🍎 [Iraqi Plus](https://apps.apple.com/us/app/iraqi-plus/id6670759105)  
+- 🍎 [Iraq Plus Co](https://apps.apple.com/us/app/iraq-plus-co-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%84%D8%B3-%D8%B4%D8%B1%D9%83%D8%A9/id6746558156)
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" height="150"/>
-</p>
+## Contact
 
----
-
-## 🧩 What I Do
-- Build scalable mobile systems (not just UI)
-- Integrate complex APIs & backend logic
-- Handle real-time features (tracking, sockets)
-- Deliver production-ready apps
-
----
-
-## 📫 Connect With Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-naser-9a6342227/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Naser-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://www.facebook.com/ahmd.nasr.740492" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-Ahmed%20Naser-blue?style=for-the-badge&logo=facebook" />
-  </a>
-  <a href="https://www.instagram.com/ahmed.nasser909" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Ahmed%20Naser-pink?style=for-the-badge&logo=instagram" />
-  </a>
-  <a href="http://wa.me/+201121362555" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat%20Now-green?style=for-the-badge&logo=whatsapp" />
-  </a>
-</p>
-
----
-
-⭐ I build apps that people actually use.
+- Email: [ahmednaserb9@gmail.com](mailto:ahmednaserb9@gmail.com)
+- WhatsApp: [+20 112 136 2555](https://wa.me/201121362555)
+- LinkedIn: [ahmednaser7897](https://www.linkedin.com/in/ahmednaser7897/)
