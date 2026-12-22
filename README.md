@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ahmed Naser</h1>
-<h3 align="center">Flutter Developer in Cairo, open to remote roles and relocation</h3>
+<h3 align="center">Software Engineer | Flutter & ASP.NET Core | Open to remote roles and relocation</h3>
 
 <p align="center">
   <a href="https://ahmednaser7897.github.io/portfolio/">Portfolio</a> ·
